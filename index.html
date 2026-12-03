@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenny Jones Sr | IT Experience & Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Kenny Jones Sr</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#work">My Work</a></li>
+          <li><a href="#websites">Websites</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-outline" aria-label="Toggle theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Kenny Jones Sr</h1>
+        <p class="subheading">An Online Representation of My IT Experience.</p>
+        <div class="hero-buttons">
+          <a href="#work" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IT Work & Experience Section -->
+    <section id="work" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">IT Experience &amp; Projects</h2>
+        <div class="grid">
+          <div class="card">
+            <span class="tag">Infrastructure &amp; Systems</span>
+            <h3>System Administration &amp; Support</h3>
+            <p>Deploying, managing, and troubleshooting enterprise workstations, servers, and day-to-day technical operations.</p>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="card-link">View Repository &rarr;</a>
+          </div>
+
+          <div class="card">
+            <span class="tag">Networking &amp; Security</span>
+            <h3>Network Architecture &amp; Hardening</h3>
+            <p>Configuring secure LAN/WAN environments, firewall policies, VPN access, and proactive endpoint security.</p>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="card-link">View Documentation &rarr;</a>
+          </div>
+
+          <div class="card">
+            <span class="tag">Automation &amp; Web</span>
+            <h3>Scripting &amp; Web Solutions</h3>
+            <p>Building automated workflows, internal tools, and clean web interfaces to streamline IT processes.</p>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="card-link">View Project &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Websites Section -->
+    <section id="websites" class="section-base">
+      <div class="container">
+        <h2 class="section-title">My Other Websites</h2>
+        <p class="section-intro">Explore my other online properties, technical blogs, and web projects.</p>
+        <div class="grid">
+          <a href="https://example-site-1.com" target="_blank" rel="noopener" class="card link-card">
+            <h3>Primary Website / Blog</h3>
+            <p>Articles, troubleshooting guides, and technical insights from my IT career.</p>
+            <span class="card-link">Visit Website &nearr;</span>
+          </a>
+
+          <a href="https://github.com/your-username" target="_blank" rel="noopener" class="card link-card">
+            <h3>GitHub Profile</h3>
+            <p>Source code, configuration scripts, and open-source repositories.</p>
+            <span class="card-link">Visit GitHub &nearr;</span>
+          </a>
+
+          <a href="https://example-site-2.com" target="_blank" rel="noopener" class="card link-card">
+            <h3>Secondary Project / Resource</h3>
+            <p>Additional tools, homelab documentation, or business services.</p>
+            <span class="card-link">Visit Website &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Method Contact Section -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-intro">Reach out directly using whichever method works best for you.</p>
+
+        <div class="contact-layout">
+          <!-- Direct Contact Cards -->
+          <div class="contact-methods">
+            <div class="contact-card">
+              <h3>Email</h3>
+              <p>For inquiries, consulting, or opportunities:</p>
+              <a href="mailto:kenny@example.com" class="contact-action">kenny@example.com</a>
+              <button type="button" id="copy-email-btn" class="btn-outline btn-sm" data-email="kenny@example.com">Copy Email</button>
+              <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-card">
+              <h3>Phone / Text</h3>
+              <p>Available during standard business hours:</p>
+              <a href="tel:+15551234567" class="contact-action">(555) 123-4567</a>
+            </div>
+
+            <div class="contact-card">
+              <h3>Professional Networks</h3>
+              <p>Connect or message me online:</p>
+              <div class="social-links">
+                <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" class="btn-outline btn-sm">LinkedIn</a>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener" class="btn-outline btn-sm">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Message Form (Opens user's email client with pre-filled details) -->
+          <form id="direct-message-form" class="card message-form">
+            <h3>Send a Quick Message</h3>
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" placeholder="Jane Doe" required />
+
+            <label for="sender-subject">Subject</label>
+            <input type="text" id="sender-subject" placeholder="IT Opportunity / Inquiry" required />
+
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" rows="4" placeholder="How can I help you?" required></textarea>
+
+            <button type="submit" class="btn-primary">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Kenny Jones Sr. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
